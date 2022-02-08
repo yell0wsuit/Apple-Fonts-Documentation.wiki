@@ -20,7 +20,7 @@ To exit, type <code>exit()</code>. This will go back to the Windows command line
 For example, it will look something like this: <code>ttx "D:\SF Pro\SF-Pro-Text-RegularItalic.otf"</code></li><br />
 <li>Wait until it finishes generating the .ttx file. It's in the same folder of the .otf file you've dropped.</li><br />
 <li>Open .ttx file with Notepad++.</li><br />
-<li>Check the value cheatsheet here (link coming soon). Use <kbd>Ctrl</kbd> + <kbd>F</kbd> to find the value.<br />
+<li><a href="https://github.com/yell0wsuit/Apple-Fonts-Documentation/wiki/Value-cheatsheet-and-name-metadata" target="_blank">Check the value cheatsheet here</a>. Use <kbd>Ctrl</kbd> + <kbd>F</kbd> to find the value.<br />
 After changing the value, save the file.</li><br />
 <li>Now type <code>ttx </code> (space included behind "ttx") again, but drop the modified .ttx file into the command prompt window. This will generate the new .otf file.<br />
 Don't worry, this won't overwrite the original .otf file, the new file will have <code>#1</code>, <code>#2</code>, etc. in the filename.<br />
