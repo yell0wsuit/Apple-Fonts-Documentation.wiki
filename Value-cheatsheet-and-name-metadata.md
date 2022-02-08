@@ -12,7 +12,7 @@ General rule: Only look for the macStyle and fsSelection values in the .ttx file
 
 ### Italic
 **Value**:
-<table><thead><tr><th></th><th>Change to</th></tr></thead><tbody><tr><td>macStyle value</td><td>00000000 00000010</td></tr><tr><td>fsSelection value</td><td>00000000 00000001</td></tr></tbody></table>
+<table><thead><tr><th>Find</th><th>Change to</th></tr></thead><tbody><tr><td>macStyle value</td><td>00000000 00000010</td></tr><tr><td>fsSelection value</td><td>00000000 00000001</td></tr></tbody></table>
 
 General ways how to change: Look at the table. Example, find ``macStyle value`` in the .ttx file, change the value inside the quotation mark ``"`` into ``00000000 00000010``.  
 It'll look like this: ``<macStyle value="00000000 00000010"/>``. Do the same for ``fsSelection value``.
@@ -24,10 +24,10 @@ It'll look like this: ``<macStyle value="00000000 00000010"/>``. Do the same for
 
 ### Bold
 **Value**:
-<table><thead><tr><th></th><th>Change to</th></tr></thead><tbody><tr><td>macStyle value</td><td>00000000 00000001</td></tr><tr><td>fsSelection value</td><td>00000000 00100000</td></tr></tbody></table>
+<table><thead><tr><th>Find</th><th>Change to</th></tr></thead><tbody><tr><td>macStyle value</td><td>00000000 00000001</td></tr><tr><td>fsSelection value</td><td>00000000 00100000</td></tr></tbody></table>
 
 ***
 
 ### Bold Italic
 **Value**:
-<table><thead><tr><th></th><th>Change to</th></tr></thead><tbody><tr><td>macStyle value</td><td>00000000 00000011</td></tr><tr><td>fsSelection value</td><td>00000000 00100001</td></tr></tbody></table>
+<table><thead><tr><th>Find</th><th>Change to</th></tr></thead><tbody><tr><td>macStyle value</td><td>00000000 00000011</td></tr><tr><td>fsSelection value</td><td>00000000 00100001</td></tr></tbody></table>
