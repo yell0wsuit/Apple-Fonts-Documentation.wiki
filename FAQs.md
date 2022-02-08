@@ -1,5 +1,3 @@
-# FAQs (Frequently Asked Questions)
-
 ## How do I open the .dmg file on Windows?
 Download [7-zip](https://www.7-zip.org/). Open .dmg file with it, then open the .pkg file. The font files are located in ``Payload~\.\Library\Fonts\``
 
