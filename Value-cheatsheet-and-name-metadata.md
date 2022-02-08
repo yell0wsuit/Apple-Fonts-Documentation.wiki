@@ -1,6 +1,6 @@
 This section is a work-in-progress (WIP).
 
-In order to let Windows and Microsoft Word properly recognize the weight, you need to change some values and the font's metadata (specifically the name).
+In order to let Windows and Microsoft Word properly recognize the weight and italic style, you need to change some values and the font's metadata (specifically the name).
 
 # Sans-serif fonts
 Check out the [Wikipedia about this font's feature](https://en.wikipedia.org/wiki/Sans-serif).  
