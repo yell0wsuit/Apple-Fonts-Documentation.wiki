@@ -6,6 +6,8 @@ In order to let Windows and Microsoft Word properly recognize the weight, you ne
 Check out the [Wikipedia about this font's feature](https://en.wikipedia.org/wiki/Sans-serif).  
 Example: SF Pro, SF Compact.
 
+General rule: Only look for the macStyle and fsSelection values in the .ttx file.
+
 ## Value
 
 ### Italic
