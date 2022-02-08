@@ -21,4 +21,4 @@ For example, it will look something like this: ``ttx "D:\SF Pro\SF-Pro-Text-Regu
 6. Open .ttx file with Notepad++.
 7. Check the value cheatsheet here (link coming soon). Use <kbd>Ctrl</kbd> + <kbd>F</kbd> to find the value.  
 After changing the value, save the file.
-8. Now type <code>ttx </code> (space included behind "ttx") again, but drop the modified .ttx file into the command prompt window. This will generate the .otf file based on the changes. Don't worry, this won't overwrite the original .otf file, the new file has ``#1``, ``#2``, etc. in filename.
+8. Now type <code>ttx </code> (space included behind "ttx") again, but drop the modified .ttx file into the command prompt window. This will generate the .otf file based on the changes. Don't worry, this won't overwrite the original .otf file, the new file has ``#1``, ``#2``, etc. in filename. For example, ``SF-Pro-Text-RegularItalic#1.otf``
