@@ -1,3 +1,5 @@
+The FAQs (Frequently Asked Questions) may be updated frequently as new questions arise. You can ask in the [Discussions](https://github.com/yell0wsuit/Apple-Fonts-Documentation/discussions) tab and choose "Q&A".
+
 ## How do I open the .dmg file on Windows?
 Download [7-zip](https://www.7-zip.org/). Open .dmg file with it, then open the .pkg file. The font files are located in ``Payload~\.\Library\Fonts\``
 
