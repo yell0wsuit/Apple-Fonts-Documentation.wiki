@@ -45,4 +45,4 @@ For the Italic variant, check the Italic value table above.
 # Serif fonts
 Currently, only the New York font is serif.
 
-Besides changing the macStyle and fsSelection values, you'll also need to change the ``<panose>`` tag inside ``<OS_2>``.
+Besides changing the macStyle and fsSelection values, you'll also need to change the ``<panose>`` tag inside ``<OS_2>``. This allows Microsoft Word properly use italic style, otherwise it'll fallback to oblique (aka "faux" italic").
