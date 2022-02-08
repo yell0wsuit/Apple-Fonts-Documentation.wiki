@@ -38,7 +38,7 @@ It'll look like this: ``<macStyle value="00000000 00000010"/>``. Do the same for
 **Name metadata** (Ultralight for example. Can be done the same for the other weights):
 <table><thead><tr><th>Find</th><th>Original value</th><th>Change to</th></tr></thead><tbody><tr><td>&lt;namerecord nameID="1"</td><td>[font name]</td><td>[font name] Ultralight</td></tr><tr><td>&lt;namerecord nameID="2"</td><td>Ultralight</td><td>Regular</td></tr><tr><td>&lt;namerecord nameID="16"</td><td>[font name]</td><td>[font name] Ultralight</td></tr><tr><td>&lt;namerecord nameID="17"</td><td>Ultralight</td><td>Regular</td></tr></tbody></table>
 
-For the Italic variant, check the Italic value table above.
+For the Italic variant, check the Italic value table above. Do not use Bold and Bold Italic variants.
 
 ***
 
