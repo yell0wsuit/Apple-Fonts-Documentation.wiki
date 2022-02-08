@@ -1,5 +1,3 @@
-This section is a work-in-progress (WIP).
-
 This guide is for Windows OS only. Linux users do not need to change the metadata, as the OS automatically detects the weights like Apple's OSes.
 
 ## Preparation
