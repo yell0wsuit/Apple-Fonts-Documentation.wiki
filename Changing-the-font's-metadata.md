@@ -8,18 +8,21 @@ This guide is for Windows OS only. Linux users do not need to change the metadat
 3. Downloaded Apple fonts, especially fonts you want to change their metadata (except Regular weight  -- Italic variant needs to be changed though).
 
 ## Installation
-1. Open command prompt by pressing the <kbd>⊞ Win</kbd> + <kbd>R</kbd>, then type ``cmd``.  
-(Or install [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701) from Microsoft Store and search it in the Start menu on Windows 10/11.)
-2. Verify that Python 3 is installed correctly by typing ``python``.  
-![](https://i.imgur.com/uyAdhwL.png)  
-To exit, type ``exit()``. This will go back to the Windows command line.  
-![](https://i.imgur.com/ndwyU5D.png)
-3. Install **fonttools**. Type the following command: ``pip install fonttools``. Verify it is installed by typing ``fonttools``.
-4. Type <code>ttx </code> (space included behind "ttx"), then drag-and-drop the .otf font file into the command prompt window.  
-For example, it will look something like this: ``ttx "D:\SF Pro\SF-Pro-Text-RegularItalic.otf"``
-5. Wait until it finishes generating the .ttx file. It's in the same folder of the .otf file you've dropped.
-6. Open .ttx file with Notepad++.
-7. Check the value cheatsheet here (link coming soon). Use <kbd>Ctrl</kbd> + <kbd>F</kbd> to find the value.  
-After changing the value, save the file.
-8. Now type <code>ttx </code> (space included behind "ttx") again, but drop the modified .ttx file into the command prompt window. This will generate the new .otf file.  
-Don't worry, this won't overwrite the original .otf file, the new file has ``#1``, ``#2``, etc. in filename. For example, <code>SF-Pro-Text-RegularItalic#1.otf</code>
+<ol>
+<li>Open command prompt by pressing the <kbd>⊞ Win</kbd> + <kbd>R</kbd>, then type <code>cmd</code>.<br />
+(Or install <a href="https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk70">Windows Terminal</a> from Microsoft Store and search it in the Start menu on Windows 10/11.)</li><br />
+<li>Verify that Python 3 is installed correctly by typing <code>python</code>.<br />
+<img src="https://i.imgur.com/uyAdhwL.png"><br />
+To exit, type <code>exit()</code>. This will go back to the Windows command line.<br />
+<img src="https://i.imgur.com/ndwyU5D.png"></li><br />
+<li>Install <strong>fonttools</strong>. Type the following command: <code>pip install fonttools</code>. Verify it is installed by typing <code>fonttools</code>.</li><br />
+<li>Type <code>ttx </code> (space included behind "ttx"), then drag-and-drop the .otf font file into the command prompt window.<br />
+For example, it will look something like this: <code>ttx "D:\SF Pro\SF-Pro-Text-RegularItalic.otf"</code></li><br />
+<li>Wait until it finishes generating the .ttx file. It's in the same folder of the .otf file you've dropped.</li><br />
+<li>Open .ttx file with Notepad++.</li><br />
+<li>Check the value cheatsheet here (link coming soon). Use <kbd>Ctrl</kbd> + <kbd>F</kbd> to find the value.<br />
+After changing the value, save the file.</li><br />
+<li>Now type <code>ttx </code> (space included behind "ttx") again, but drop the modified .ttx file into the command prompt window. This will generate the new .otf file.<br />
+Don't worry, this won't overwrite the original .otf file, the new file will have <code>#1</code>, <code>#2</code>, etc. in the filename.<br />
+For example, <code>SF-Pro-Text-RegularItalic#1.otf</code></li><br />
+</ol>
