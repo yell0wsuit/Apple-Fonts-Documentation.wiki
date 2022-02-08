@@ -3,7 +3,7 @@ The FAQs (Frequently Asked Questions) may be updated frequently as new questions
 ## How do I open the .dmg file on Windows?
 Download [7-zip](https://www.7-zip.org/). Open .dmg file with it, then open the .pkg file. The font files are located in ``Payload~\.\Library\Fonts\``
 
-## The font look (too) blurry on Windows. How do I fix this?
+## The font looks (too) blurry on Windows. How do I fix this?
 The font is made with Apple's font rendering in mind, since Apple's platforms (and Linux) have better font rendering than Windows. This is something that Microsoft needs to fix their font rendering problems.
 
 ## I tried install the font on Windows, so I can use it on Microsoft Word. But the Bold and Italic styles feel wrong.
