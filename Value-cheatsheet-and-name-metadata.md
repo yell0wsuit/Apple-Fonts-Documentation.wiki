@@ -39,3 +39,10 @@ It'll look like this: ``<macStyle value="00000000 00000010"/>``. Do the same for
 <table><thead><tr><th>Find</th><th>Original value</th><th>Change to</th></tr></thead><tbody><tr><td>&lt;namerecord nameID="1"</td><td>[font name]</td><td>[font name] Ultralight</td></tr><tr><td>&lt;namerecord nameID="2"</td><td>Ultralight</td><td>Regular</td></tr><tr><td>&lt;namerecord nameID="16"</td><td>[font name]</td><td>[font name] Ultralight</td></tr><tr><td>&lt;namerecord nameID="17"</td><td>Ultralight</td><td>Regular</td></tr></tbody></table>
 
 For the Italic variant, check the Italic value table above.
+
+***
+
+# Serif fonts
+Currently, only the New York font is serif.
+
+Besides changing the macStyle and fsSelection values, you'll also need to change the ``<panose>`` tag inside ``<OS_2>``.
