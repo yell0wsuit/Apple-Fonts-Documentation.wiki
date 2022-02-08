@@ -7,7 +7,7 @@ This guide is for Windows OS only. Linux users do not need to change the metadat
 2. [Python 3](https://www.python.org/downloads/). [Guide to install here](https://www.ics.uci.edu/~pattis/common/handouts/pythoneclipsejava/python.html).
 3. Downloaded Apple fonts, especially fonts you want to change their metadata (except Regular weight  -- Italic variant needs to be changed though).
 
-## Installation
+## Steps
 <ol>
 <li>Open command prompt by pressing the <kbd>⊞ Win</kbd> + <kbd>R</kbd>, then type <code>cmd</code>.<br />
 (Or install <a href="https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk70">Windows Terminal</a> from Microsoft Store and search it in the Start menu on Windows 10/11.)</li><br />
